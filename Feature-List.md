@@ -1,7 +1,3 @@
-Welcome to ScoutFound! Your one-stop platform for browsing, adding, and reviewing photogenic locations you would consider for your next film shoot.
-
-# Feature List
-
 ## 1. User Authentication
 * User can register, log in, and log out.
 * For demonstration purposes, a demo user is available to showcase the experience of a registered user.
